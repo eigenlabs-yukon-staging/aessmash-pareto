@@ -1,0 +1,219 @@
+{
+  "cipher": "AES-128",
+  "key_bits": 128,
+  "reference_work_log2": 128,
+  "rounds_supported": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "targets": {
+    "4": {
+      "rounds": 4,
+      "pairs": [
+        {
+          "pt": "00000000000000000000000000000000",
+          "ct": "12f288c37388c801896304cae8f448d7"
+        },
+        {
+          "pt": "000102030405060708090a0b0c0d0e0f",
+          "ct": "b4e38f8af9bac4a1c605182b2257f2d1"
+        },
+        {
+          "pt": "112233445566778899aabbccddeeff00",
+          "ct": "9a428787aa2cea30c1616dbfe55407d9"
+        },
+        {
+          "pt": "fedcba98765432100123456789abcdef",
+          "ct": "7e531a754b12b889e6a29141ba78e0cb"
+        },
+        {
+          "pt": "aaaaaaaaaaaaaaaabbbbbbbbbbbbbbbb",
+          "ct": "47aab457b5e187d2066dfd0bb98f1b1e"
+        },
+        {
+          "pt": "0f0e0d0c0b0a09080706050403020100",
+          "ct": "a73a2bc1810d4f39f88f4b4fee53525c"
+        }
+      ]
+    },
+    "5": {
+      "rounds": 5,
+      "pairs": [
+        {
+          "pt": "00000000000000000000000000000000",
+          "ct": "51bf339aca363105875439253280c000"
+        },
+        {
+          "pt": "000102030405060708090a0b0c0d0e0f",
+          "ct": "8c73d12671b4530c017b0f9e79adef76"
+        },
+        {
+          "pt": "112233445566778899aabbccddeeff00",
+          "ct": "466a1ae495cf7cf127d6a38480f193d0"
+        },
+        {
+          "pt": "fedcba98765432100123456789abcdef",
+          "ct": "147f3c5f9f6809bee70845b0a6fcc60e"
+        },
+        {
+          "pt": "aaaaaaaaaaaaaaaabbbbbbbbbbbbbbbb",
+          "ct": "383772065ab5cfb025d3a01a0e70774b"
+        },
+        {
+          "pt": "0f0e0d0c0b0a09080706050403020100",
+          "ct": "7c356f4568d085289a2eb08294231df5"
+        }
+      ]
+    },
+    "6": {
+      "rounds": 6,
+      "pairs": [
+        {
+          "pt": "00000000000000000000000000000000",
+          "ct": "618e79c28f25f9de0e0313d24c1d02ad"
+        },
+        {
+          "pt": "000102030405060708090a0b0c0d0e0f",
+          "ct": "e0e97c941d4673ec2b75a9772c6b9e28"
+        },
+        {
+          "pt": "112233445566778899aabbccddeeff00",
+          "ct": "f0f83e3e888ed60c735f5f6e2740db9f"
+        },
+        {
+          "pt": "fedcba98765432100123456789abcdef",
+          "ct": "b107273e3f0f5e5dc3b2f2978fbed8b5"
+        },
+        {
+          "pt": "aaaaaaaaaaaaaaaabbbbbbbbbbbbbbbb",
+          "ct": "23afd29c9b85041b00dcb54f9c23bd76"
+        },
+        {
+          "pt": "0f0e0d0c0b0a09080706050403020100",
+          "ct": "f3de139e8e6935226bee21002077ad21"
+        }
+      ]
+    },
+    "7": {
+      "rounds": 7,
+      "pairs": [
+        {
+          "pt": "00000000000000000000000000000000",
+          "ct": "ec7d2b610591f8f74734898b8f0d545d"
+        },
+        {
+          "pt": "000102030405060708090a0b0c0d0e0f",
+          "ct": "4f1991e8f43913f8d1e447ade029ac7b"
+        },
+        {
+          "pt": "112233445566778899aabbccddeeff00",
+          "ct": "f6d3dc8b8fc62978b46e625f46d94f8f"
+        },
+        {
+          "pt": "fedcba98765432100123456789abcdef",
+          "ct": "2fa0d8f96998f2570d1e1134920fa81c"
+        },
+        {
+          "pt": "aaaaaaaaaaaaaaaabbbbbbbbbbbbbbbb",
+          "ct": "039d748ef53b89c8c3f47c854c6503e8"
+        },
+        {
+          "pt": "0f0e0d0c0b0a09080706050403020100",
+          "ct": "7b5675d79348e81b563dae8a81ae4caf"
+        }
+      ]
+    },
+    "8": {
+      "rounds": 8,
+      "pairs": [
+        {
+          "pt": "00000000000000000000000000000000",
+          "ct": "82923702687831f9884fe29c407a72d4"
+        },
+        {
+          "pt": "000102030405060708090a0b0c0d0e0f",
+          "ct": "d1626042ff5b1bed25604233a08b1fb1"
+        },
+        {
+          "pt": "112233445566778899aabbccddeeff00",
+          "ct": "ec6f2e02d6a903149393202ef03037a3"
+        },
+        {
+          "pt": "fedcba98765432100123456789abcdef",
+          "ct": "6dbd9de4b105c0d612eca376297719c2"
+        },
+        {
+          "pt": "aaaaaaaaaaaaaaaabbbbbbbbbbbbbbbb",
+          "ct": "5e51caeeec6781f3b1853de001acacfa"
+        },
+        {
+          "pt": "0f0e0d0c0b0a09080706050403020100",
+          "ct": "b70cddfefcaa4e06edbb9e807e3778ca"
+        }
+      ]
+    },
+    "9": {
+      "rounds": 9,
+      "pairs": [
+        {
+          "pt": "00000000000000000000000000000000",
+          "ct": "cef9cae19ac7f242b65a990dce830323"
+        },
+        {
+          "pt": "000102030405060708090a0b0c0d0e0f",
+          "ct": "4796b42833f45e8631810752029badf3"
+        },
+        {
+          "pt": "112233445566778899aabbccddeeff00",
+          "ct": "766d6b4e623902a3ff1e074e1e4dc560"
+        },
+        {
+          "pt": "fedcba98765432100123456789abcdef",
+          "ct": "5e73b033c798ad65784b31915ac00aed"
+        },
+        {
+          "pt": "aaaaaaaaaaaaaaaabbbbbbbbbbbbbbbb",
+          "ct": "b2185b17a713c2dd8ca4a390912a33f7"
+        },
+        {
+          "pt": "0f0e0d0c0b0a09080706050403020100",
+          "ct": "668fc29e594a7941f29f05353d143194"
+        }
+      ]
+    },
+    "10": {
+      "rounds": 10,
+      "pairs": [
+        {
+          "pt": "00000000000000000000000000000000",
+          "ct": "91ee4d557e5a4dfe0e4546bca1c1339a"
+        },
+        {
+          "pt": "000102030405060708090a0b0c0d0e0f",
+          "ct": "1f3d7779a39343ea975e5556d1e4ede8"
+        },
+        {
+          "pt": "112233445566778899aabbccddeeff00",
+          "ct": "948ed6a1d0cdb75b420c788d97593f48"
+        },
+        {
+          "pt": "fedcba98765432100123456789abcdef",
+          "ct": "5010c9e2979f40893af97a0ed252d540"
+        },
+        {
+          "pt": "aaaaaaaaaaaaaaaabbbbbbbbbbbbbbbb",
+          "ct": "30a8f730fb0fd5701f2c447fb9cf2f77"
+        },
+        {
+          "pt": "0f0e0d0c0b0a09080706050403020100",
+          "ct": "c0b057539e3256047ca7d519c616913c"
+        }
+      ]
+    }
+  }
+}
