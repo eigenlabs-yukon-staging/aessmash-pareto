@@ -34,3 +34,5 @@ for it; do not substitute a guide from a moving branch.
 - Report results and omitted steps. Subagent critique is advisory;
   configured-provider review is separate. `simulate` does not judge correctness.
 <!-- llm-verifier:solver-guidance:end -->
+
+<!-- rev2 -->
